@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="ipva">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de IPVA por Estado e À Vista vs. Parcelado | IPVA Claro</title>
+  <meta name="description" content="Calcule o IPVA pelo valor da Tabela FIPE em todos os estados do Brasil e descubra se vale mais pagar à vista com desconto ou parcelado.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ferramentasonline.site/ipva/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/ipva/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/ipva/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/ipva/visual.js?v=2.0.0" defer></script>
+  <script src="/ipva/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "IPVA Claro",
+    "url": "https://ferramentasonline.site/ipva/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de IPVA por estado (Tabela FIPE) e comparador matemático de pagamento à vista com desconto versus parcelado.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/ipva/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 14l1.5-4.5A2 2 0 0 1 8.4 8h7.2a2 2 0 0 1 1.9 1.5L19 14v5h-2v-2H7v2H5v-5zm3-1a1.25 1.25 0 1 0 0-2.5A1.25 1.25 0 0 0 8 13zm8 0a1.25 1.25 0 1 0 0-2.5A1.25 1.25 0 0 0 16 13z" fill="currentColor"/></svg></span><span>IPVA Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <div class="intro">
+    <h1>Calculadora de IPVA por Estado</h1>
+    <p>Estime o valor do IPVA pela Tabela FIPE e compare desconto à vista com parcelamento rendendo no CDI.</p>
+  </div>
+
+  <section class="bench" id="calculadora" aria-label="Calculadora de IPVA">
+    <div class="bench-mode">
+      <ct-segmented id="modo" raised value="valor" label="Modo de cálculo">
+        <option value="valor">Valor do IPVA</option>
+        <option value="comp">À vista vs. parcelado</option>
+      </ct-segmented>
+    </div>
+
+    <div class="bench-grid">
+      <div class="form">
+        <div id="panel-valor">
+          <div class="row2">
+            <ct-field id="i-fipe" label="Valor FIPE do veículo (R$)" type="text" inputmode="decimal" placeholder="Ex.: 65.000"></ct-field>
+            <ct-select id="i-uf" label="Estado (UF)" value="SP">
+              <option value="SP" selected>SP — São Paulo (4%)</option>
+              <option value="RJ">RJ — Rio de Janeiro (4%)</option>
+              <option value="MG">MG — Minas Gerais (4%)</option>
+              <option value="PR">PR — Paraná (3,5%)</option>
+              <option value="RS">RS — Rio Grande do Sul (3%)</option>
+              <option value="SC">SC — Santa Catarina (2%)</option>
+              <option value="BA">BA — Bahia (2,5%)</option>
+              <option value="CE">CE — Ceará (3,5%)</option>
+              <option value="DF">DF — Distrito Federal (3,5%)</option>
+              <option value="GO">GO — Goiás (3,75%)</option>
+              <option value="PE">PE — Pernambuco (2,4%)</option>
+              <option value="ES">ES — Espírito Santo (2%)</option>
+              <option value="PA">PA — Pará (2,5%)</option>
+              <option value="AM">AM — Amazonas (3%)</option>
+              <option value="MT">MT — Mato Grosso (3%)</option>
+              <option value="MS">MS — Mato Grosso do Sul (3%)</option>
+              <option value="MA">MA — Maranhão (2,5%)</option>
+              <option value="RN">RN — Rio Grande do Norte (3%)</option>
+              <option value="PB">PB — Paraíba (2,5%)</option>
+              <option value="AL">AL — Alagoas (3%)</option>
+              <option value="SE">SE — Sergipe (2,5%)</option>
+              <option value="PI">PI — Piauí (2,5%)</option>
+              <option value="RO">RO — Rondônia (3%)</option>
+              <option value="TO">TO — Tocantins (2%)</option>
+              <option value="AC">AC — Acre (2%)</option>
+              <option value="AP">AP — Amapá (3%)</option>
+              <option value="RR">RR — Roraima (3%)</option>
+            </ct-select>
+          </div>
+          <div class="row2">
+            <ct-field id="i-aliq" label="Alíquota (%)" type="text" inputmode="decimal" value="4"></ct-field>
+            <ct-field id="i-desc" label="Desconto à vista (%)" type="text" inputmode="decimal" value="3"></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-comp" hidden>
+          <div class="row2">
+            <ct-field id="c-ipva" label="Valor cheio do IPVA (R$)" type="text" inputmode="decimal" placeholder="Ex.: 2.600"></ct-field>
+            <ct-field id="c-desc" label="Desconto à vista (%)" type="text" inputmode="decimal" value="3"></ct-field>
+          </div>
+          <div class="row2">
+            <ct-select id="c-parc" label="Número de parcelas" value="5">
+              <option value="3">3x sem juros</option>
+              <option value="5" selected>5x sem juros</option>
+              <option value="6">6x sem juros</option>
+              <option value="10">10x sem juros</option>
+            </ct-select>
+            <ct-field id="c-cdi" label="Rendimento líq. (% a.a.)" type="text" inputmode="decimal" value="10,5"></ct-field>
+          </div>
+        </div>
+
+        <div class="actions">
+          <ct-button id="btn-ex" variant="soft">Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
+      </div>
+
+      <div class="out" aria-live="polite" data-peek>
+        <div class="k-val" id="res-main">—</div>
+        <p class="k-note" id="res-sub">Informe o valor da Tabela FIPE e o estado para estimar o IPVA.</p>
+        <div class="res-grid" id="res-grid"></div>
+        <div class="out-actions">
+          <ct-button id="btn-copy" variant="soft">Copiar resumo</ct-button>
+        </div>
+        <div class="fig" id="fig"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="guias">
+    <h2>Guias práticos sobre IPVA</h2>
+    <div class="cards">
+      <a class="card" href="/ipva/aliquota-do-ipva-por-estado-no-brasil/">
+        <h3>Alíquota do IPVA por estado no Brasil</h3>
+        <p>Tabela de referência de 2% a 4% para carros de passeio nos 26 estados e DF.</p>
+      </a>
+      <a class="card" href="/ipva/ipva-a-vista-com-desconto-ou-parcelado-qual-vale-mais/">
+        <h3>IPVA à vista com desconto ou parcelado?</h3>
+        <p>Quando 3% de desconto compensa frente ao CDI e quando parcelar ganha no valor presente.</p>
+      </a>
+      <a class="card" href="/ipva/como-calcular-ipva-pelo-valor-da-tabela-fipe/">
+        <h3>Como calcular o IPVA pela Tabela FIPE</h3>
+        <p>Passo a passo da conta, base venal da Sefaz e por que carros flex/elétricos variam.</p>
+      </a>
+      <a class="card" href="/ipva/quando-o-carro-fica-isento-de-ipva-por-estado/">
+        <h3>Quando o carro fica isento de IPVA por estado</h3>
+        <p>Faixas de isenção por idade do veículo (10, 15, 20 ou 30 anos) conforme cada UF.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Outras ferramentas úteis</h2>
+    <div class="cards">
+      <a class="card" href="https://ferramentasonline.site/combustivel/"><h3>Combustível Claro</h3><p>Compare etanol vs. gasolina pelo consumo real do carro.</p></a>
+      <a class="card" href="https://ferramentasonline.site/viagem/"><h3>Viagem Clara</h3><p>Estime combustível, pedágios e rateio de viagem de carro.</p></a>
+      <a class="card" href="https://ferramentasonline.site/financiamento/"><h3>Financiamento Claro</h3><p>Compare parcelas SAC e Price e amortização extra.</p></a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom no-print">
+  <div class="wrap"><div class="fine"><span>IPVA Claro — Estimativa informativa com alíquotas de referência para automóveis de passeio. Consulte a Sefaz do seu estado para o valor oficial da guia. Cálculo 100% local, sem armazenamento de dados.</span></div></div>
+</footer>
+</body>
+</html>
