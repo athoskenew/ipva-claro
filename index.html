@@ -3,17 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de IPVA por Estado e À Vista vs. Parcelado | IPVA Claro</title>
-  <meta name="description" content="Calcule o IPVA pelo valor da Tabela FIPE em todos os estados do Brasil e descubra se vale mais pagar à vista com desconto ou parcelado.">
+  <title>Calculadora de IPVA por Estado: Valor e Parcelas</title>
+  <meta name="description" content="Estime o IPVA com valor de referência FIPE e alíquota editável; compare desconto à vista e parcelas com a taxa que informar. Consulte sua SEFAZ.">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://ferramentasonline.site/ipva/"
+  <link rel="canonical" href="https://ferramentasonline.site/ipva/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Kit Claro">
-  <meta property="og:title" content="Calculadora de IPVA por Estado e À Vista vs. Parcelado | IPVA Claro">
-  <meta property="og:description" content="Calcule o IPVA pelo valor da Tabela FIPE em todos os estados do Brasil e descubra se vale mais pagar à vista com desconto ou parcelado.">
-  <meta property="og:url" content="https://ferramentasonline.site/ipva/">  <meta name="twitter:title" content="Calculadora de IPVA por Estado e À Vista vs. Parcelado | IPVA Claro">
-  <meta name="twitter:description" content="Calcule o IPVA pelo valor da Tabela FIPE em todos os estados do Brasil e descubra se vale mais pagar à vista com desconto ou parcelado.">>
+  <meta property="og:title" content="Calculadora de IPVA por Estado: Valor e Parcelas">
+  <meta property="og:description" content="Estime o IPVA com valor de referência FIPE e alíquota editável; compare desconto à vista e parcelas com a taxa que informar. Consulte sua SEFAZ.">
+  <meta property="og:url" content="https://ferramentasonline.site/ipva/">
+  <meta name="twitter:title" content="Calculadora de IPVA por Estado: Valor e Parcelas">
+  <meta name="twitter:description" content="Estime o IPVA com valor de referência FIPE e alíquota editável; compare desconto à vista e parcelas com a taxa que informar. Consulte sua SEFAZ.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
   <meta name="generator" content="Kit Claro 2.0.0">
@@ -21,7 +22,7 @@
   <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/ipva/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/ipva/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/ipva/visual.js?v=2.0.0" defer></script>
@@ -46,6 +47,38 @@
   <meta property="og:image:alt" content="Calculadora de IPVA por Estado e À Vista vs. Parcelado — ferramenta online gratuita em ferramentasonline.site/ipva/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/ipva/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como estimar o valor do IPVA usando a FIPE?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Informe o valor do veículo usado como referência, selecione a UF e confira/ajuste a alíquota. A estimativa é o valor informado multiplicado pela alíquota; a base venal e a regra da SEFAZ podem ser diferentes, então o resultado não é a guia oficial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "As alíquotas e os descontos exibidos são os valores oficiais atuais do meu estado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não trate os padrões como confirmação oficial. As regras podem variar por exercício, UF, categoria e elegibilidade; confira a SEFAZ. Nesta calculadora, valor FIPE, alíquota e desconto são premissas editáveis e não há consulta automática à Secretaria da Fazenda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que a comparação entre pagamento à vista e parcelado considera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compara o desconto à vista informado com o valor presente das parcelas usando a taxa líquida anual que você informar. O modelo assume a primeira parcela hoje e as demais nos meses seguintes; não busca calendário, juros, taxas ou condições reais do seu estado."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -177,6 +210,14 @@
       <a class="card" href="https://ferramentasonline.site/financiamento/"><h3>Financiamento Claro</h3><p>Compare parcelas SAC e Price e amortização extra.</p></a>
     </div>
   </section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre cálculo do IPVA</h2>
+  <div class="kc-faq-list">
+    <details><summary>Como estimar o valor do IPVA usando a FIPE?</summary><p>Informe o valor do veículo usado como referência, selecione a UF e confira/ajuste a alíquota. A estimativa é o valor informado multiplicado pela alíquota; a base venal e a regra da SEFAZ podem ser diferentes, então o resultado não é a guia oficial.</p></details>
+    <details><summary>As alíquotas e os descontos exibidos são os valores oficiais atuais do meu estado?</summary><p>Não trate os padrões como confirmação oficial. As regras podem variar por exercício, UF, categoria e elegibilidade; confira a SEFAZ. Nesta calculadora, valor FIPE, alíquota e desconto são premissas editáveis e não há consulta automática à Secretaria da Fazenda.</p></details>
+    <details><summary>O que a comparação entre pagamento à vista e parcelado considera?</summary><p>Compara o desconto à vista informado com o valor presente das parcelas usando a taxa líquida anual que você informar. O modelo assume a primeira parcela hoje e as demais nos meses seguintes; não busca calendário, juros, taxas ou condições reais do seu estado.</p></details>
+  </div>
+</section>
 </main>
 
 <footer class="bottom no-print">
